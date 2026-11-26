@@ -33,10 +33,6 @@ npm run dev
 
 ## Prints
 
-### MER/DER
-
-![MER DER](docs/der_energia.png)
-
 ### Cadastro de Usuário
 
 ![Cadastro](docs/01.usuario.cadastrar.png)
